@@ -6,6 +6,8 @@ target/
 
 application-local.properties
 
+DOCUMENTATION.md
+
 ### STS ###
 .apt_generated
 .classpath
